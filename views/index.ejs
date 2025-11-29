@@ -8,11 +8,11 @@
     <body>
         <h1>Taco Recipes</h1>
 
-        <section class="recipeContainer">
+        <section>
             <form action="/recipe" method="POST">
                 <button type="submit" name="choice" value="0">Chicken</button>
-                <button type="submit" name="choice" value="0">Chicken</button>
-                <button type="submit" name="choice" value="0">Chicken</button>
+                <button type="submit" name="choice" value="1">Beef</button>
+                <button type="submit" name="choice" value="2">Fish</button>
             </form>
 
             <% if (locals.recipe) { %>
@@ -20,7 +20,7 @@
 
                 <h3>Ingredients</h3>
                 
-                <ul id="ingredientsList">
+                <ul>
                     <li>
                         <%= recipe.ingredients.protein.name %>,
                         <%= recipe.ingredients.protein.preparation %>
@@ -39,6 +39,5 @@
                 <h2>Pick you favourite Taco ingredient</h2>
             <% } %>
         </section>
-
     </body>
 </html>
