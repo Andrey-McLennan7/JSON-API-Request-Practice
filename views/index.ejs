@@ -6,6 +6,39 @@
         <title>Taco Recipes</title>
     </head>
     <body>
-        
+        <h1>Taco Recipes</h1>
+
+        <section id="recipeContainer">
+            <form>
+                <button type="submit" name="choice" value="0">Chicken</button>
+                <button type="submit" name="choice" value="0">Chicken</button>
+                <button type="submit" name="choice" value="0">Chicken</button>
+            </form>
+
+            <% if (locals.recipe) { %>
+                <h2><%= recipe.name %></h2>
+
+                <h3>Ingredients</h3>
+                
+                <ul id="ingredientsList">
+                    <li>
+                        <%= recipe.ingredients.protein.name %>,
+                        <%= recipe.ingredients.protein.preparation %>
+                    </li>
+
+                    <li>
+                        <%= recipe.ingredients.salsa.name %>
+                    </li>
+
+                    <% recipe.ingredients.toppings.forEach(topping => { %>
+                        <li><%= topping.quantity %>, <%= topping.name %></li>
+                    <% }) %>
+                </ul>
+                
+            <% } else { %>
+                <h2>Pick you favourite Taco ingredient</h2>
+            <% } %>
+        </section>
+
     </body>
 </html>
