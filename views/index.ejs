@@ -8,8 +8,8 @@
     <body>
         <h1>Taco Recipes</h1>
 
-        <section id="recipeContainer">
-            <form>
+        <section class="recipeContainer">
+            <form action="/recipe" method="POST">
                 <button type="submit" name="choice" value="0">Chicken</button>
                 <button type="submit" name="choice" value="0">Chicken</button>
                 <button type="submit" name="choice" value="0">Chicken</button>
@@ -34,7 +34,7 @@
                         <li><%= topping.quantity %>, <%= topping.name %></li>
                     <% }) %>
                 </ul>
-                
+
             <% } else { %>
                 <h2>Pick you favourite Taco ingredient</h2>
             <% } %>
